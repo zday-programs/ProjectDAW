@@ -1,0 +1,26 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+
+
+# Gradle
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local audio recordings
+*.wav
+
+# Operating system
+.DS_Store
+Thumbs.db
